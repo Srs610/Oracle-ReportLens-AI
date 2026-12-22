@@ -1,0 +1,450 @@
+Q2 Fiscal Year 2027
+Earnings
+ December 14, 2026
+
+
+
+
+Copyright © 2026, Oracle and/or its affiliates.
+---
+Safe Harbor Statement
+
+
+    Statements in this presentation relating to Oracle’s future plans, expectations, beliefs,
+    intentions and prospects including our financial guidance, targets and assumptions through
+    fiscal 2030, planned data center buildouts, capital expenditure and funding needs, the timing
+    of positive free cash flow, expected applications growth and anticipated customer benefits of
+    our expanded purchasing model are “forward-looking statements” and are subject to
+    material risks and uncertainties. Many factors could affect our current expectations and our
+    actual results, and could cause actual results to differ materially. A detailed discussion of
+    these factors and other risks that affect our business is contained in our U.S. Securities and
+    Exchange Commission (SEC) filings, including our most recent reports on Form 10-K and
+    Form 10-Q, particularly under the heading “Risk Factors.” Copies of these filings are available
+    online from the SEC or by contacting Oracle’s Investor Relations Department at (650) 506-
+    4073 or by clicking on SEC Filings on Oracle’s Investor Relations website at
+    https://www.oracle.com/investor. All information set forth in this presentation is current as
+    of December 14, 2026. Oracle undertakes no duty to update any statement in light of new
+    information or future events.
+
+2       Copyright © 2026, Oracle and/or its affiliates
+---
+Non-GAAP Financial Measures
+
+
+
+    To supplement our financial results presented on a GAAP basis, we use non-GAAP
+    measures, which exclude certain business combination accounting entries and expenses
+    related to acquisitions and other significant expenses including stock-based compensation,
+    that we believe are helpful in understanding our past financial performance and our future
+    results. Our non-GAAP financial measures are not meant to be considered in isolation or as
+    a substitute for comparable GAAP measures, and should be read only in conjunction with
+    our consolidated financial statements prepared in accordance with GAAP. Today’s
+    discussion includes certain non-GAAP financial measures.
+
+
+
+
+3      Copyright © 2026, Oracle and/or its affiliates
+---
+Q2 FY27 Financial Highlights
+                                                                   1
+
+
+
+
+                                             $22.1B                      $9.3B                    $2.04            (2)
+
+
+                                                    +38% USD           +39% USD / 42% Op Margin         +33% USD
+
+                                                  Total Revenue        Non-GAAP Op Income          Non-GAAP EPS
+
+
+
+
+                                             $10.0B                      $4.3B                       $638B
+                                                    +146% USD                 +10% USD            +$115B Y/Y and -$26B Q/Q
+
+                                      Cloud Infra Revenue (IaaS)   Cloud Apps Revenue (SaaS)            Total RPO
+
+
+
+
+    1 – Growt h rates are year-over-year growth
+    2 – Growth excludes Q2 FY26 one-time gain
+
+
+
+4           Copyright © 2026, Oracle and/or its affiliates
+---
+Oracle Cloud Revenue Highlights
+                                                                                        1
+
+
+
+
+                                                                                                     Q2 FY27
+
+                                                          Cloud Applications                $4.3B          +10%
+                                                          Fusion Back-Office                $1.6B          +14%
+                                                          NetSuite                          $1.1B              +5%
+                                                          Industry (incl Oracle Health)     $1.2B          +12%
+                                                          Other                             $0.4B              +5%
+
+                                                          Cloud Infrastructure              $10.0B         +146%
+
+                                                          Database                          $0.9B          +24%
+
+                                                              of which Multi-Cloud DB                      +208%
+
+                                                          Infrastructure (CPU & GPU)        $9.0B          +179%
+
+
+
+
+    1 – Growt h rates are year-over-year growth in USD.
+
+
+
+
+5            Copyright © 2026, Oracle and/or its affiliates
+---
+Q2 FY27 Balance Sheet and Cash Flow Highlights
+
+
+
+
+                                  $6.4B                                       $30.8B                             -$24.4B
+                                       +210% Y/Y
+
+                              Operating Cash Flow                         Total Capital Expenditures                    Free Cash Flow
+
+
+
+
+                                                        $25.5B                                  $638B
+                                                            Net Cash Outlay                  +$115B Y/Y and -$26B Q/Q
+
+                                                       Net Capital Expenditures                        RPO
+
+
+
+
+6     Copyright © 2026, Oracle and/or its affiliates
+---
+Multiple Pathways to Continued, Durable Growth
+    Q2 Customer Highlights
+
+
+
+
+                                                        Cross-sell    Expanded Success
+         On-Premise to Cloud
+                                                       Applications        with AI
+
+
+
+
+7     Copyright © 2026, Oracle and/or its affiliates
+---
+Oracle Cloud Universal Credits Expansion
+    A new way to buy
+
+
+
+
+                                                             Customer Benefits
+
+                                                       ✓ Greater flexibility
+        Customers can now use Oracle Cloud
+        Universal Credits across OCI, database,        ✓ Price certainty
+        Fusion, and select Industry applications.      ✓ Increased purchasing power
+        This expanded purchasing model will            ✓ Simpler procurement
+        help customers accelerate AI adoption,
+                                                       ✓ Clear visibility
+        simplify procurement, and adapt their
+        technology investments as business             ✓ Deployment ease
+        priorities change
+
+
+
+
+8     Copyright © 2026, Oracle and/or its affiliates
+---
+AI Adoption and Pricing Models
+
+
+
+
+     Token usage across Fusion                         Customer accounts      Consumption / outcome-based
+           grew to over                                using AI in NetSuite   as % of Industry SaaS Revenue
+
+
+                1 trillion                                31,000+                        25%
+
+
+
+
+9     Copyright © 2026, Oracle and/or its affiliates
+---
+Q2 FY27: Accelerated Data Center Delivery
+
+
+
+
+              77                                          7               <35        days
+
+        Data Center                                     Countries          Average DC Power
+      Capacity projects                                                      availability to
+                                                                               revenue
+
+
+
+
+                                                          >
+      Capacity delivered                                            Capacity delivered
+         in H1 FY27                                                   in all of FY26
+10     Copyright © 2026, Oracle and/or its affiliates
+---
+Abilene, Texas
+                                                        Abilene, our first
+                                                        GW campus,
+                                                        is fully delivered
+
+
+Large site                                      Shackelford, Texas           Doña Ana, New Mexico
+
+
+progress
+
+                                                Saline, Michigan             Port Washington, Wisconsin
+
+
+
+
+11   Copyright © 2026, Oracle and/or its affiliates
+---
+N EW PR ODUCT LAUN CHES
+
+
+                           Oracle Media Fabric
+
+
+
+
+                                                                                  Oracle AI Data Platform
+
+                           Core Infrastructure
+
+
+
+
+                                                                   Oracle AI SMB Bundle      Oracle AI Workspace
+
+
+
+
+12   Copyright © 2026, Oracle and/or its affiliates
+---
+Accelerated growth
+                                                      across products,
+                                                      customers, and partners
+
+
+
+
+13   Copyright © 2026, Oracle and/or its affiliates
+---
+Q3 FY27 Guidance
+
+
+                                                     36% – 40%                 38% – 42%
+                                                                   USD           Constant Currency
+
+                                                              Total Revenue      Total Revenue
+
+
+
+
+                                                     75% – 81%                 77% – 83%
+                                                                   USD           Constant Currency
+
+                                                              Cloud Revenue      Cloud Revenue
+
+
+
+
+                                                    $2.03 – $2.11             $2.07 – $2.15
+                                                                +14% - 18%         +16% - 20%
+                                                                   USD           Constant Currency
+
+                                                              Non-GAAP EPS       Non-GAAP EPS
+
+
+
+     1 – Growt h rates are year-over-year growth.
+
+
+
+
+14           Copyright © 2026, Oracle and/or its affiliates
+---
+FY27 Guidance
+
+
+
+
+                                 $90B+                          $8.10+                        $90–95B
+                           +34% y/y in constant currency     +18% y/y1 in constant currency   ~$70B net cash outlay
+
+                                    Total Revenue                 Non-GAAP EPS                      Capex
+
+
+
+
+     1– Growth excludes FY26 one-time gains
+
+
+
+
+15          Copyright © 2026, Oracle and/or its affiliates
+---
+FY27–FY30 INVESTMENT CYCLE
+
+
+          FINAL RAISE COMPLETE
+
+
+     $20B raised
+     $10B in equity and $10B in debt
+
+
+     Oracle needs no further capital raise for this investment
+     cycle, except for debt refinancing
+
+
+
+16     Copyright © 2026, Oracle and/or its affiliates
+---
+Fully Funded Path to Positive Free Cash Flow
+     (2H FY28)
+
+
+
+
+                                                        ~$25B
+
+                       ~6GW (1)                                                       ~$45B
+
+                      ~$220B
+                       Total                                                                       ~$40B
+                      Capex (2)
+
+
+                                                                     ~50% Reduction in                              ~$90B
+                                                                 Upfront Cash Requirements
+                                                                                                                                       $20B
+      Q2                                                                                                                                            Q4
+     FY27                                                                                                                                          FY28
+                     Remaining      Vendor Financing                                       BYOH   Prepayments   Other Cash Flows   Final Capital
+                  Investment (Self-                                                                              (OCF less Other      Raised
+                      Funded)                                                                                      Cash Needs)
+
+     (1) Reflects remaining GW buildout after accounting for 850MW delivered in Q1’FY27.
+     (2) Calculated based on illustrative 1GW example.
+
+17         Copyright © 2026, Oracle and/or its affiliates
+---
+Vendor Financing Example
+
+     $15.7B committed DDTL to finance eligible data center equipment;
+     Oracle has the option to draw funds in stages through March 29, 2029
+
+
+
+        1           Flexible timeline to draw against the supplier credit agreement
+
+
+
+        2           Attractive fixed rate of 5.5% on amortizing 5yr loans
+
+
+
+        3           Secured by first-priority liens on equipment financed by this agreement
+
+
+
+
+18     Copyright © 2026, Oracle and/or its affiliates
+---
+Reiterating Commitments from Investor Day
+       Accelerating Shareholder Value throughout the FY27-FY30 Investment Cycle
+
+
+                                                    FY27                                       FY28                                      FY29                                               FY30
+
+
+     Differentiated
+                                               $90B+                                                                                                                                 $225B+
+                                            Total Revenues                                                                                                                           Total Revenue
+     Growth                                +34% y/y in constant
+                                                                                                                                                                                   35%+ FY26-30 CAGR
+                                                currency
+
+
+
+
+     Strong                                   $8.10+                                       FCF +                                   $30B+                                 40%+ $21.00+
+     Profitability                                                                                                                                                       Non-GAAP                   Non-GAAP
+                                           Non-GAAP EPS                                During H2 28                             Free Cash Flow                           Op Margin                     EPS
+
+
+
+     Disciplined                                 $20B                                                                                <3.5x
+     Capital                                                                        Fully Funded                               Net Debt-to-                                        Self-Funded
+                                                Final Raise                                                                  Adjusted EBITDA
+                                                                                                                                             (1)
+
+     Allocation                                 Completed
+                                        $10B equity & $10B debt                                                                    Self-Funded
+       Note: All figures presented are on a non-GAAP basis. (1) Net debt includes borrowings, vendor financing, and operating and finance lease liabilities, less cash and marketable securities. Adjusted EBITDA is based on
+       Oracle’s reported non-GAAP results, with depreciation and operating lease expense added back.
+
+19            Copyright © 2026, Oracle and/or its affiliates
+---
+Q&A
+
+Copyright © 2026, Oracle and/or its affiliates.
+---
+Appendix
+
+
+
+
+21   Copyright © 2026, Oracle and/or its affiliates
+---
+Q3 and Full Year FY27 Financial Model Assumptions
+
+
+                                   Q3 FY27                   FY2027
+
+                           ~$1.8 – 2.0B                 ~$6.9 - 7.1B
+                                  Interest Expense          Interest Expense
+
+
+
+
+                             20% - 22%                   20% - 22%
+                                Non-GAAP Tax Rate          Non-GAAP Tax Rate
+
+
+
+
+                               ~3,150 M                   ~3,100 M
+                           Diluted Shares Outstanding   Diluted Shares Outstanding
+
+
+
+22     Copyright © 2026, Oracle and/or its affiliates
+---
+Copyright © 2026, Oracle and/or its affiliates.

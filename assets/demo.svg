@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1000" height="560" fill="#0f2a44"/>
+  <text x="50" y="62" fill="#ffffff" font-size="38" font-weight="700">AI Due Diligence Copilot</text>
+  <text x="50" y="98" fill="#bcd3ea" font-size="20">Ask Oracle filings. Get cited answers. No guessing.</text>
+  <rect x="50" y="130" width="900" height="360" rx="18" fill="#ffffff"/>
+  <rect x="80" y="160" width="250" height="300" rx="12" fill="#eef4fb"/>
+  <text x="105" y="200" fill="#0f2a44" font-size="22" font-weight="700">Documents</text>
+  <text x="105" y="240" fill="#334155" font-size="17">• Oracle 10-K FY2026</text>
+  <text x="105" y="272" fill="#334155" font-size="17">• Oracle 10-Q Q2 FY27</text>
+  <text x="105" y="304" fill="#334155" font-size="17">• Earnings slides</text>
+  <text x="105" y="365" fill="#0f2a44" font-size="34" font-weight="700">560</text>
+  <text x="105" y="392" fill="#64748b" font-size="16">searchable chunks</text>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="9s" repeatCount="indefinite"/>
+    <text x="370" y="200" fill="#0f2a44" font-size="20" font-weight="700">Ask a question</text>
+    <rect x="370" y="218" width="540" height="52" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="390" y="251" fill="#334155" font-size="19">Who are the main customers?</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25;0.35;0.9;1" dur="9s" repeatCount="indefinite"/>
+    <text x="370" y="315" fill="#0f2a44" font-size="20" font-weight="700">Answer</text>
+    <text x="370" y="348" fill="#334155" font-size="18">Businesses of various sizes and industries,</text>
+    <text x="370" y="376" fill="#334155" font-size="18">government agencies, educational institutions</text>
+    <text x="370" y="404" fill="#334155" font-size="18">and resellers.</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.6;0.92;1" dur="9s" repeatCount="indefinite"/>
+    <rect x="370" y="425" width="540" height="42" rx="10" fill="#dcfce7"/>
+    <text x="390" y="452" fill="#166534" font-size="17" font-weight="700">Source 1: oracle_10k_fy2026, page 5</text>
+  </g>
+  <text x="50" y="532" fill="#bcd3ea" font-size="18">Hybrid search + reranking • 20-question test: 10/20 → 15/20 fully supported</text>
+</svg>

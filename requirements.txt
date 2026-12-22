@@ -1,0 +1,7 @@
+streamlit
+chromadb==1.5.9
+tokenizers<1
+pydantic-settings
+PyMuPDF
+openai
+python-dotenv
