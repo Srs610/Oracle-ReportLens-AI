@@ -1,4 +1,4 @@
-"""Core text logic for AI Due Diligence Copilot.
+"""Core text logic for Oracle ReportLens AI.
 
 This file uses only Python's standard library. That makes the most
 important ideas (chunking, keyword search, reranking, citations) easy to

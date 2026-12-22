@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
   <rect width="1000" height="560" fill="#0f2a44"/>
-  <text x="50" y="62" fill="#ffffff" font-size="38" font-weight="700">AI Due Diligence Copilot</text>
+  <text x="50" y="62" fill="#ffffff" font-size="38" font-weight="700">Oracle ReportLens AI</text>
   <text x="50" y="98" fill="#bcd3ea" font-size="20">Ask Oracle filings. Get cited answers. No guessing.</text>
   <rect x="50" y="130" width="900" height="360" rx="18" fill="#ffffff"/>
   <rect x="80" y="160" width="250" height="300" rx="12" fill="#eef4fb"/>

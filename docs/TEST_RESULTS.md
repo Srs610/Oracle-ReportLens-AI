@@ -1,4 +1,4 @@
-# AI Due Diligence Copilot — Manual Test Results
+# Oracle ReportLens AI — Manual Test Results
 
 Date started: 2026-12-22
 Company/documents: Oracle FY2026 10-K, Q2 FY27 10-Q, Q2 FY27 earnings slides (560 chunks)

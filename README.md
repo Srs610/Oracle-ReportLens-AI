@@ -1,4 +1,4 @@
-# AI Due Diligence Copilot
+# Oracle ReportLens AI
 
 Ask plain-English questions about a company and get answers only from its public filings, with the exact document and page shown for every source.
 

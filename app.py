@@ -1,4 +1,4 @@
-"""Streamlit screen for AI Due Diligence Copilot."""
+"""Streamlit screen for Oracle ReportLens AI."""
 
 from pathlib import Path
 
@@ -9,9 +9,9 @@ from ingest import UPLOAD_FOLDER, build_knowledge_base, find_documents, get_coll
 from search import hybrid_search
 
 
-st.set_page_config(page_title="AI Due Diligence Copilot", page_icon="🔎", layout="wide")
+st.set_page_config(page_title="Oracle ReportLens AI", page_icon="🔎", layout="wide")
 
-st.title("AI Due Diligence Copilot")
+st.title("Oracle ReportLens AI")
 st.write(
     "Ask questions about a company. Answers come only from the loaded "
     "public documents, and the exact sources are shown below."
